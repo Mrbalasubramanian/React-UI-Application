@@ -1,0 +1,12 @@
+
+form{
+    margin-left: auto;
+}
+.containe{
+    width: 50%;
+    height: 200px;
+    border: 2px red solid;
+    border-radius: 10px;
+    padding-left: 10px;
+    margin: 10px;
+}
